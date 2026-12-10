@@ -1,5 +1,4 @@
-﻿name: Build Shapes Catalog
-
+name: Build Shapes Catalog
 on:
   push:
     branches: [ main ]
@@ -7,49 +6,40 @@ on:
       - 'shapes/**'
       - '.github/workflows/build-catalog.yml'
   workflow_dispatch:
-
 permissions:
   contents: write
-
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
       - name: Generate shapes.json
         run: |
           python3 - << 'EOF'
           import os, json
-
           base_dir = "shapes"
           items = []
-
-          for category in sorted(os.listdir(base_dir)):
-              cat_path = os.path.join(base_dir, category)
-              if not os.path.isdir(cat_path):
-                  continue
-              for fname in sorted(os.listdir(cat_path)):
-                  if fname.lower().endswith(".svg"):
-                      title = os.path.splitext(fname)[0].replace("_", " ").replace("-", " ").title()
+          categories = ["all"] if base_dir == "models" else []
+          for cat in sorted(os.listdir(base_dir)):
+              cp = os.path.join(base_dir, cat)
+              if not os.path.isdir(cp): continue
+              if base_dir == "models": categories.append(cat)
+              for fn in sorted(os.listdir(cp)):
+                  if fn.lower().endswith((".svg",)):
                       items.append({
-                          "id": f"{category}/{fname}",
-                          "title": title,
-                          "category": category,
-                          "path": f"{base_dir}/{category}/{fname}"
+                          "id": f"{cat}/{fn}",
+                          "title": os.path.splitext(fn)[0].replace("_", " ").replace("-", " ").title(),
+                          "category": cat,
+                          "path": f"{base_dir}/{cat}/{fn}"
                       })
-
-          raw_prefix = "https://githubusercontent.com" + "NemesisBrowser/NemasisDocs-Shapes/refs/heads/main/"
-          catalog = {
-              "base_raw": raw_prefix,
-              "count": len(items),
-              "items": items
-          }
-
+          s = chr(47)
+          raw = f"https:{s}{s}https://githubusercontent.com{s}NemesisBrowser{s}NemesisDocs-Shapes{s}refs{s}heads{s}main{s}"
+          data = {"base_raw": raw, "count": len(items), "items": items}
+          if categories:
+              data["categories"] = categories
           with open("shapes.json", "w", encoding="utf-8") as f:
-              json.dump(catalog, f, indent=2)
+              json.dump(data, f, indent=2)
           EOF
-
       - name: Commit shapes.json
         run: |
           git config user.name "github-actions[bot]"

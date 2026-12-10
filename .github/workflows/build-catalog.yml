@@ -39,8 +39,9 @@ jobs:
                           "path": f"{base_dir}/{category}/{fname}"
                       })
 
+          raw_prefix = "https://githubusercontent.com" + "NemesisBrowser/NemasisDocs-Shapes/refs/heads/main/"
           catalog = {
-              "base_raw": "https://githubusercontent.com",
+              "base_raw": raw_prefix,
               "count": len(items),
               "items": items
           }

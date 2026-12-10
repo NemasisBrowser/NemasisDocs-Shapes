@@ -1,0 +1,1848 @@
+{
+  "base_raw": "https://githubusercontent.comNemesisBrowser/NemasisDocs-Shapes/refs/heads/main/",
+  "count": 307,
+  "items": [
+    {
+      "id": "arrows/arrow_down_amber.svg",
+      "title": "Arrow Down Amber",
+      "category": "arrows",
+      "path": "shapes/arrows/arrow_down_amber.svg"
+    },
+    {
+      "id": "arrows/arrow_down_blue.svg",
+      "title": "Arrow Down Blue",
+      "category": "arrows",
+      "path": "shapes/arrows/arrow_down_blue.svg"
+    },
+    {
+      "id": "arrows/arrow_down_dashed.svg",
+      "title": "Arrow Down Dashed",
+      "category": "arrows",
+      "path": "shapes/arrows/arrow_down_dashed.svg"
+    },
+    {
+      "id": "arrows/arrow_down_emerald.svg",
+      "title": "Arrow Down Emerald",
+      "category": "arrows",
+      "path": "shapes/arrows/arrow_down_emerald.svg"
+    },
+    {
+      "id": "arrows/arrow_down_outline.svg",
+      "title": "Arrow Down Outline",
+      "category": "arrows",
+      "path": "shapes/arrows/arrow_down_outline.svg"
+    },
+    {
+      "id": "arrows/arrow_down_rose.svg",
+      "title": "Arrow Down Rose",
+      "category": "arrows",
+      "path": "shapes/arrows/arrow_down_rose.svg"
+    },
+    {
+      "id": "arrows/arrow_left_amber.svg",
+      "title": "Arrow Left Amber",
+      "category": "arrows",
+      "path": "shapes/arrows/arrow_left_amber.svg"
+    },
+    {
+      "id": "arrows/arrow_left_blue.svg",
+      "title": "Arrow Left Blue",
+      "category": "arrows",
+      "path": "shapes/arrows/arrow_left_blue.svg"
+    },
+    {
+      "id": "arrows/arrow_left_dashed.svg",
+      "title": "Arrow Left Dashed",
+      "category": "arrows",
+      "path": "shapes/arrows/arrow_left_dashed.svg"
+    },
+    {
+      "id": "arrows/arrow_left_emerald.svg",
+      "title": "Arrow Left Emerald",
+      "category": "arrows",
+      "path": "shapes/arrows/arrow_left_emerald.svg"
+    },
+    {
+      "id": "arrows/arrow_left_outline.svg",
+      "title": "Arrow Left Outline",
+      "category": "arrows",
+      "path": "shapes/arrows/arrow_left_outline.svg"
+    },
+    {
+      "id": "arrows/arrow_left_rose.svg",
+      "title": "Arrow Left Rose",
+      "category": "arrows",
+      "path": "shapes/arrows/arrow_left_rose.svg"
+    },
+    {
+      "id": "arrows/arrow_right_amber.svg",
+      "title": "Arrow Right Amber",
+      "category": "arrows",
+      "path": "shapes/arrows/arrow_right_amber.svg"
+    },
+    {
+      "id": "arrows/arrow_right_blue.svg",
+      "title": "Arrow Right Blue",
+      "category": "arrows",
+      "path": "shapes/arrows/arrow_right_blue.svg"
+    },
+    {
+      "id": "arrows/arrow_right_dashed.svg",
+      "title": "Arrow Right Dashed",
+      "category": "arrows",
+      "path": "shapes/arrows/arrow_right_dashed.svg"
+    },
+    {
+      "id": "arrows/arrow_right_emerald.svg",
+      "title": "Arrow Right Emerald",
+      "category": "arrows",
+      "path": "shapes/arrows/arrow_right_emerald.svg"
+    },
+    {
+      "id": "arrows/arrow_right_outline.svg",
+      "title": "Arrow Right Outline",
+      "category": "arrows",
+      "path": "shapes/arrows/arrow_right_outline.svg"
+    },
+    {
+      "id": "arrows/arrow_right_rose.svg",
+      "title": "Arrow Right Rose",
+      "category": "arrows",
+      "path": "shapes/arrows/arrow_right_rose.svg"
+    },
+    {
+      "id": "arrows/arrow_up_amber.svg",
+      "title": "Arrow Up Amber",
+      "category": "arrows",
+      "path": "shapes/arrows/arrow_up_amber.svg"
+    },
+    {
+      "id": "arrows/arrow_up_blue.svg",
+      "title": "Arrow Up Blue",
+      "category": "arrows",
+      "path": "shapes/arrows/arrow_up_blue.svg"
+    },
+    {
+      "id": "arrows/arrow_up_dashed.svg",
+      "title": "Arrow Up Dashed",
+      "category": "arrows",
+      "path": "shapes/arrows/arrow_up_dashed.svg"
+    },
+    {
+      "id": "arrows/arrow_up_emerald.svg",
+      "title": "Arrow Up Emerald",
+      "category": "arrows",
+      "path": "shapes/arrows/arrow_up_emerald.svg"
+    },
+    {
+      "id": "arrows/arrow_up_outline.svg",
+      "title": "Arrow Up Outline",
+      "category": "arrows",
+      "path": "shapes/arrows/arrow_up_outline.svg"
+    },
+    {
+      "id": "arrows/arrow_up_rose.svg",
+      "title": "Arrow Up Rose",
+      "category": "arrows",
+      "path": "shapes/arrows/arrow_up_rose.svg"
+    },
+    {
+      "id": "arrows/chevron_right.svg",
+      "title": "Chevron Right",
+      "category": "arrows",
+      "path": "shapes/arrows/chevron_right.svg"
+    },
+    {
+      "id": "arrows/chevron_right_amber.svg",
+      "title": "Chevron Right Amber",
+      "category": "arrows",
+      "path": "shapes/arrows/chevron_right_amber.svg"
+    },
+    {
+      "id": "arrows/chevron_right_blue.svg",
+      "title": "Chevron Right Blue",
+      "category": "arrows",
+      "path": "shapes/arrows/chevron_right_blue.svg"
+    },
+    {
+      "id": "arrows/chevron_right_dashed.svg",
+      "title": "Chevron Right Dashed",
+      "category": "arrows",
+      "path": "shapes/arrows/chevron_right_dashed.svg"
+    },
+    {
+      "id": "arrows/chevron_right_emerald.svg",
+      "title": "Chevron Right Emerald",
+      "category": "arrows",
+      "path": "shapes/arrows/chevron_right_emerald.svg"
+    },
+    {
+      "id": "arrows/chevron_right_outline.svg",
+      "title": "Chevron Right Outline",
+      "category": "arrows",
+      "path": "shapes/arrows/chevron_right_outline.svg"
+    },
+    {
+      "id": "arrows/chevron_right_rose.svg",
+      "title": "Chevron Right Rose",
+      "category": "arrows",
+      "path": "shapes/arrows/chevron_right_rose.svg"
+    },
+    {
+      "id": "arrows/double_horizontal_amber.svg",
+      "title": "Double Horizontal Amber",
+      "category": "arrows",
+      "path": "shapes/arrows/double_horizontal_amber.svg"
+    },
+    {
+      "id": "arrows/double_horizontal_arrow.svg",
+      "title": "Double Horizontal Arrow",
+      "category": "arrows",
+      "path": "shapes/arrows/double_horizontal_arrow.svg"
+    },
+    {
+      "id": "arrows/double_horizontal_blue.svg",
+      "title": "Double Horizontal Blue",
+      "category": "arrows",
+      "path": "shapes/arrows/double_horizontal_blue.svg"
+    },
+    {
+      "id": "arrows/double_horizontal_dashed.svg",
+      "title": "Double Horizontal Dashed",
+      "category": "arrows",
+      "path": "shapes/arrows/double_horizontal_dashed.svg"
+    },
+    {
+      "id": "arrows/double_horizontal_emerald.svg",
+      "title": "Double Horizontal Emerald",
+      "category": "arrows",
+      "path": "shapes/arrows/double_horizontal_emerald.svg"
+    },
+    {
+      "id": "arrows/double_horizontal_outline.svg",
+      "title": "Double Horizontal Outline",
+      "category": "arrows",
+      "path": "shapes/arrows/double_horizontal_outline.svg"
+    },
+    {
+      "id": "arrows/double_horizontal_rose.svg",
+      "title": "Double Horizontal Rose",
+      "category": "arrows",
+      "path": "shapes/arrows/double_horizontal_rose.svg"
+    },
+    {
+      "id": "arrows/double_vertical_amber.svg",
+      "title": "Double Vertical Amber",
+      "category": "arrows",
+      "path": "shapes/arrows/double_vertical_amber.svg"
+    },
+    {
+      "id": "arrows/double_vertical_blue.svg",
+      "title": "Double Vertical Blue",
+      "category": "arrows",
+      "path": "shapes/arrows/double_vertical_blue.svg"
+    },
+    {
+      "id": "arrows/double_vertical_dashed.svg",
+      "title": "Double Vertical Dashed",
+      "category": "arrows",
+      "path": "shapes/arrows/double_vertical_dashed.svg"
+    },
+    {
+      "id": "arrows/double_vertical_emerald.svg",
+      "title": "Double Vertical Emerald",
+      "category": "arrows",
+      "path": "shapes/arrows/double_vertical_emerald.svg"
+    },
+    {
+      "id": "arrows/double_vertical_outline.svg",
+      "title": "Double Vertical Outline",
+      "category": "arrows",
+      "path": "shapes/arrows/double_vertical_outline.svg"
+    },
+    {
+      "id": "arrows/double_vertical_rose.svg",
+      "title": "Double Vertical Rose",
+      "category": "arrows",
+      "path": "shapes/arrows/double_vertical_rose.svg"
+    },
+    {
+      "id": "arrows/down_arrow.svg",
+      "title": "Down Arrow",
+      "category": "arrows",
+      "path": "shapes/arrows/down_arrow.svg"
+    },
+    {
+      "id": "arrows/left_arrow.svg",
+      "title": "Left Arrow",
+      "category": "arrows",
+      "path": "shapes/arrows/left_arrow.svg"
+    },
+    {
+      "id": "arrows/notched_arrow_amber.svg",
+      "title": "Notched Arrow Amber",
+      "category": "arrows",
+      "path": "shapes/arrows/notched_arrow_amber.svg"
+    },
+    {
+      "id": "arrows/notched_arrow_blue.svg",
+      "title": "Notched Arrow Blue",
+      "category": "arrows",
+      "path": "shapes/arrows/notched_arrow_blue.svg"
+    },
+    {
+      "id": "arrows/notched_arrow_dashed.svg",
+      "title": "Notched Arrow Dashed",
+      "category": "arrows",
+      "path": "shapes/arrows/notched_arrow_dashed.svg"
+    },
+    {
+      "id": "arrows/notched_arrow_emerald.svg",
+      "title": "Notched Arrow Emerald",
+      "category": "arrows",
+      "path": "shapes/arrows/notched_arrow_emerald.svg"
+    },
+    {
+      "id": "arrows/notched_arrow_outline.svg",
+      "title": "Notched Arrow Outline",
+      "category": "arrows",
+      "path": "shapes/arrows/notched_arrow_outline.svg"
+    },
+    {
+      "id": "arrows/notched_arrow_rose.svg",
+      "title": "Notched Arrow Rose",
+      "category": "arrows",
+      "path": "shapes/arrows/notched_arrow_rose.svg"
+    },
+    {
+      "id": "arrows/right_arrow.svg",
+      "title": "Right Arrow",
+      "category": "arrows",
+      "path": "shapes/arrows/right_arrow.svg"
+    },
+    {
+      "id": "arrows/up_arrow.svg",
+      "title": "Up Arrow",
+      "category": "arrows",
+      "path": "shapes/arrows/up_arrow.svg"
+    },
+    {
+      "id": "basic_shapes/circle.svg",
+      "title": "Circle",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/circle.svg"
+    },
+    {
+      "id": "basic_shapes/circle_amber.svg",
+      "title": "Circle Amber",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/circle_amber.svg"
+    },
+    {
+      "id": "basic_shapes/circle_blue.svg",
+      "title": "Circle Blue",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/circle_blue.svg"
+    },
+    {
+      "id": "basic_shapes/circle_dashed.svg",
+      "title": "Circle Dashed",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/circle_dashed.svg"
+    },
+    {
+      "id": "basic_shapes/circle_emerald.svg",
+      "title": "Circle Emerald",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/circle_emerald.svg"
+    },
+    {
+      "id": "basic_shapes/circle_outline.svg",
+      "title": "Circle Outline",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/circle_outline.svg"
+    },
+    {
+      "id": "basic_shapes/circle_rose.svg",
+      "title": "Circle Rose",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/circle_rose.svg"
+    },
+    {
+      "id": "basic_shapes/diamond.svg",
+      "title": "Diamond",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/diamond.svg"
+    },
+    {
+      "id": "basic_shapes/diamond_amber.svg",
+      "title": "Diamond Amber",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/diamond_amber.svg"
+    },
+    {
+      "id": "basic_shapes/diamond_blue.svg",
+      "title": "Diamond Blue",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/diamond_blue.svg"
+    },
+    {
+      "id": "basic_shapes/diamond_dashed.svg",
+      "title": "Diamond Dashed",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/diamond_dashed.svg"
+    },
+    {
+      "id": "basic_shapes/diamond_emerald.svg",
+      "title": "Diamond Emerald",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/diamond_emerald.svg"
+    },
+    {
+      "id": "basic_shapes/diamond_outline.svg",
+      "title": "Diamond Outline",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/diamond_outline.svg"
+    },
+    {
+      "id": "basic_shapes/diamond_rose.svg",
+      "title": "Diamond Rose",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/diamond_rose.svg"
+    },
+    {
+      "id": "basic_shapes/hexagon.svg",
+      "title": "Hexagon",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/hexagon.svg"
+    },
+    {
+      "id": "basic_shapes/hexagon_amber.svg",
+      "title": "Hexagon Amber",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/hexagon_amber.svg"
+    },
+    {
+      "id": "basic_shapes/hexagon_blue.svg",
+      "title": "Hexagon Blue",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/hexagon_blue.svg"
+    },
+    {
+      "id": "basic_shapes/hexagon_dashed.svg",
+      "title": "Hexagon Dashed",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/hexagon_dashed.svg"
+    },
+    {
+      "id": "basic_shapes/hexagon_emerald.svg",
+      "title": "Hexagon Emerald",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/hexagon_emerald.svg"
+    },
+    {
+      "id": "basic_shapes/hexagon_outline.svg",
+      "title": "Hexagon Outline",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/hexagon_outline.svg"
+    },
+    {
+      "id": "basic_shapes/hexagon_rose.svg",
+      "title": "Hexagon Rose",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/hexagon_rose.svg"
+    },
+    {
+      "id": "basic_shapes/octagon_amber.svg",
+      "title": "Octagon Amber",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/octagon_amber.svg"
+    },
+    {
+      "id": "basic_shapes/octagon_blue.svg",
+      "title": "Octagon Blue",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/octagon_blue.svg"
+    },
+    {
+      "id": "basic_shapes/octagon_dashed.svg",
+      "title": "Octagon Dashed",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/octagon_dashed.svg"
+    },
+    {
+      "id": "basic_shapes/octagon_emerald.svg",
+      "title": "Octagon Emerald",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/octagon_emerald.svg"
+    },
+    {
+      "id": "basic_shapes/octagon_outline.svg",
+      "title": "Octagon Outline",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/octagon_outline.svg"
+    },
+    {
+      "id": "basic_shapes/octagon_rose.svg",
+      "title": "Octagon Rose",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/octagon_rose.svg"
+    },
+    {
+      "id": "basic_shapes/oval.svg",
+      "title": "Oval",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/oval.svg"
+    },
+    {
+      "id": "basic_shapes/oval_amber.svg",
+      "title": "Oval Amber",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/oval_amber.svg"
+    },
+    {
+      "id": "basic_shapes/oval_blue.svg",
+      "title": "Oval Blue",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/oval_blue.svg"
+    },
+    {
+      "id": "basic_shapes/oval_dashed.svg",
+      "title": "Oval Dashed",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/oval_dashed.svg"
+    },
+    {
+      "id": "basic_shapes/oval_emerald.svg",
+      "title": "Oval Emerald",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/oval_emerald.svg"
+    },
+    {
+      "id": "basic_shapes/oval_outline.svg",
+      "title": "Oval Outline",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/oval_outline.svg"
+    },
+    {
+      "id": "basic_shapes/oval_rose.svg",
+      "title": "Oval Rose",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/oval_rose.svg"
+    },
+    {
+      "id": "basic_shapes/parallelogram.svg",
+      "title": "Parallelogram",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/parallelogram.svg"
+    },
+    {
+      "id": "basic_shapes/pentagon.svg",
+      "title": "Pentagon",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/pentagon.svg"
+    },
+    {
+      "id": "basic_shapes/pentagon_amber.svg",
+      "title": "Pentagon Amber",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/pentagon_amber.svg"
+    },
+    {
+      "id": "basic_shapes/pentagon_blue.svg",
+      "title": "Pentagon Blue",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/pentagon_blue.svg"
+    },
+    {
+      "id": "basic_shapes/pentagon_dashed.svg",
+      "title": "Pentagon Dashed",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/pentagon_dashed.svg"
+    },
+    {
+      "id": "basic_shapes/pentagon_emerald.svg",
+      "title": "Pentagon Emerald",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/pentagon_emerald.svg"
+    },
+    {
+      "id": "basic_shapes/pentagon_outline.svg",
+      "title": "Pentagon Outline",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/pentagon_outline.svg"
+    },
+    {
+      "id": "basic_shapes/pentagon_rose.svg",
+      "title": "Pentagon Rose",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/pentagon_rose.svg"
+    },
+    {
+      "id": "basic_shapes/pill_amber.svg",
+      "title": "Pill Amber",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/pill_amber.svg"
+    },
+    {
+      "id": "basic_shapes/pill_blue.svg",
+      "title": "Pill Blue",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/pill_blue.svg"
+    },
+    {
+      "id": "basic_shapes/pill_dashed.svg",
+      "title": "Pill Dashed",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/pill_dashed.svg"
+    },
+    {
+      "id": "basic_shapes/pill_emerald.svg",
+      "title": "Pill Emerald",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/pill_emerald.svg"
+    },
+    {
+      "id": "basic_shapes/pill_outline.svg",
+      "title": "Pill Outline",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/pill_outline.svg"
+    },
+    {
+      "id": "basic_shapes/pill_rose.svg",
+      "title": "Pill Rose",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/pill_rose.svg"
+    },
+    {
+      "id": "basic_shapes/rectangle.svg",
+      "title": "Rectangle",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/rectangle.svg"
+    },
+    {
+      "id": "basic_shapes/rectangle_amber.svg",
+      "title": "Rectangle Amber",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/rectangle_amber.svg"
+    },
+    {
+      "id": "basic_shapes/rectangle_blue.svg",
+      "title": "Rectangle Blue",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/rectangle_blue.svg"
+    },
+    {
+      "id": "basic_shapes/rectangle_dashed.svg",
+      "title": "Rectangle Dashed",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/rectangle_dashed.svg"
+    },
+    {
+      "id": "basic_shapes/rectangle_emerald.svg",
+      "title": "Rectangle Emerald",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/rectangle_emerald.svg"
+    },
+    {
+      "id": "basic_shapes/rectangle_outline.svg",
+      "title": "Rectangle Outline",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/rectangle_outline.svg"
+    },
+    {
+      "id": "basic_shapes/rectangle_rose.svg",
+      "title": "Rectangle Rose",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/rectangle_rose.svg"
+    },
+    {
+      "id": "basic_shapes/right_triangle_amber.svg",
+      "title": "Right Triangle Amber",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/right_triangle_amber.svg"
+    },
+    {
+      "id": "basic_shapes/right_triangle_blue.svg",
+      "title": "Right Triangle Blue",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/right_triangle_blue.svg"
+    },
+    {
+      "id": "basic_shapes/right_triangle_dashed.svg",
+      "title": "Right Triangle Dashed",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/right_triangle_dashed.svg"
+    },
+    {
+      "id": "basic_shapes/right_triangle_emerald.svg",
+      "title": "Right Triangle Emerald",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/right_triangle_emerald.svg"
+    },
+    {
+      "id": "basic_shapes/right_triangle_outline.svg",
+      "title": "Right Triangle Outline",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/right_triangle_outline.svg"
+    },
+    {
+      "id": "basic_shapes/right_triangle_rose.svg",
+      "title": "Right Triangle Rose",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/right_triangle_rose.svg"
+    },
+    {
+      "id": "basic_shapes/rounded_rect_amber.svg",
+      "title": "Rounded Rect Amber",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/rounded_rect_amber.svg"
+    },
+    {
+      "id": "basic_shapes/rounded_rect_blue.svg",
+      "title": "Rounded Rect Blue",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/rounded_rect_blue.svg"
+    },
+    {
+      "id": "basic_shapes/rounded_rect_dashed.svg",
+      "title": "Rounded Rect Dashed",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/rounded_rect_dashed.svg"
+    },
+    {
+      "id": "basic_shapes/rounded_rect_emerald.svg",
+      "title": "Rounded Rect Emerald",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/rounded_rect_emerald.svg"
+    },
+    {
+      "id": "basic_shapes/rounded_rect_outline.svg",
+      "title": "Rounded Rect Outline",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/rounded_rect_outline.svg"
+    },
+    {
+      "id": "basic_shapes/rounded_rect_rose.svg",
+      "title": "Rounded Rect Rose",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/rounded_rect_rose.svg"
+    },
+    {
+      "id": "basic_shapes/rounded_rectangle.svg",
+      "title": "Rounded Rectangle",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/rounded_rectangle.svg"
+    },
+    {
+      "id": "basic_shapes/square_amber.svg",
+      "title": "Square Amber",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/square_amber.svg"
+    },
+    {
+      "id": "basic_shapes/square_blue.svg",
+      "title": "Square Blue",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/square_blue.svg"
+    },
+    {
+      "id": "basic_shapes/square_dashed.svg",
+      "title": "Square Dashed",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/square_dashed.svg"
+    },
+    {
+      "id": "basic_shapes/square_emerald.svg",
+      "title": "Square Emerald",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/square_emerald.svg"
+    },
+    {
+      "id": "basic_shapes/square_outline.svg",
+      "title": "Square Outline",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/square_outline.svg"
+    },
+    {
+      "id": "basic_shapes/square_rose.svg",
+      "title": "Square Rose",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/square_rose.svg"
+    },
+    {
+      "id": "basic_shapes/trapezoid.svg",
+      "title": "Trapezoid",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/trapezoid.svg"
+    },
+    {
+      "id": "basic_shapes/triangle.svg",
+      "title": "Triangle",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/triangle.svg"
+    },
+    {
+      "id": "basic_shapes/triangle_amber.svg",
+      "title": "Triangle Amber",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/triangle_amber.svg"
+    },
+    {
+      "id": "basic_shapes/triangle_blue.svg",
+      "title": "Triangle Blue",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/triangle_blue.svg"
+    },
+    {
+      "id": "basic_shapes/triangle_dashed.svg",
+      "title": "Triangle Dashed",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/triangle_dashed.svg"
+    },
+    {
+      "id": "basic_shapes/triangle_emerald.svg",
+      "title": "Triangle Emerald",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/triangle_emerald.svg"
+    },
+    {
+      "id": "basic_shapes/triangle_outline.svg",
+      "title": "Triangle Outline",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/triangle_outline.svg"
+    },
+    {
+      "id": "basic_shapes/triangle_rose.svg",
+      "title": "Triangle Rose",
+      "category": "basic_shapes",
+      "path": "shapes/basic_shapes/triangle_rose.svg"
+    },
+    {
+      "id": "callouts/speech_oval.svg",
+      "title": "Speech Oval",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_oval.svg"
+    },
+    {
+      "id": "callouts/speech_oval_amber.svg",
+      "title": "Speech Oval Amber",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_oval_amber.svg"
+    },
+    {
+      "id": "callouts/speech_oval_blue.svg",
+      "title": "Speech Oval Blue",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_oval_blue.svg"
+    },
+    {
+      "id": "callouts/speech_oval_dashed.svg",
+      "title": "Speech Oval Dashed",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_oval_dashed.svg"
+    },
+    {
+      "id": "callouts/speech_oval_emerald.svg",
+      "title": "Speech Oval Emerald",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_oval_emerald.svg"
+    },
+    {
+      "id": "callouts/speech_oval_outline.svg",
+      "title": "Speech Oval Outline",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_oval_outline.svg"
+    },
+    {
+      "id": "callouts/speech_oval_rose.svg",
+      "title": "Speech Oval Rose",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_oval_rose.svg"
+    },
+    {
+      "id": "callouts/speech_rect_left_amber.svg",
+      "title": "Speech Rect Left Amber",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_rect_left_amber.svg"
+    },
+    {
+      "id": "callouts/speech_rect_left_blue.svg",
+      "title": "Speech Rect Left Blue",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_rect_left_blue.svg"
+    },
+    {
+      "id": "callouts/speech_rect_left_dashed.svg",
+      "title": "Speech Rect Left Dashed",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_rect_left_dashed.svg"
+    },
+    {
+      "id": "callouts/speech_rect_left_emerald.svg",
+      "title": "Speech Rect Left Emerald",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_rect_left_emerald.svg"
+    },
+    {
+      "id": "callouts/speech_rect_left_outline.svg",
+      "title": "Speech Rect Left Outline",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_rect_left_outline.svg"
+    },
+    {
+      "id": "callouts/speech_rect_left_rose.svg",
+      "title": "Speech Rect Left Rose",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_rect_left_rose.svg"
+    },
+    {
+      "id": "callouts/speech_rect_right_amber.svg",
+      "title": "Speech Rect Right Amber",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_rect_right_amber.svg"
+    },
+    {
+      "id": "callouts/speech_rect_right_blue.svg",
+      "title": "Speech Rect Right Blue",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_rect_right_blue.svg"
+    },
+    {
+      "id": "callouts/speech_rect_right_dashed.svg",
+      "title": "Speech Rect Right Dashed",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_rect_right_dashed.svg"
+    },
+    {
+      "id": "callouts/speech_rect_right_emerald.svg",
+      "title": "Speech Rect Right Emerald",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_rect_right_emerald.svg"
+    },
+    {
+      "id": "callouts/speech_rect_right_outline.svg",
+      "title": "Speech Rect Right Outline",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_rect_right_outline.svg"
+    },
+    {
+      "id": "callouts/speech_rect_right_rose.svg",
+      "title": "Speech Rect Right Rose",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_rect_right_rose.svg"
+    },
+    {
+      "id": "callouts/speech_rectangle.svg",
+      "title": "Speech Rectangle",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_rectangle.svg"
+    },
+    {
+      "id": "callouts/speech_rounded.svg",
+      "title": "Speech Rounded",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_rounded.svg"
+    },
+    {
+      "id": "callouts/speech_rounded_amber.svg",
+      "title": "Speech Rounded Amber",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_rounded_amber.svg"
+    },
+    {
+      "id": "callouts/speech_rounded_blue.svg",
+      "title": "Speech Rounded Blue",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_rounded_blue.svg"
+    },
+    {
+      "id": "callouts/speech_rounded_dashed.svg",
+      "title": "Speech Rounded Dashed",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_rounded_dashed.svg"
+    },
+    {
+      "id": "callouts/speech_rounded_emerald.svg",
+      "title": "Speech Rounded Emerald",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_rounded_emerald.svg"
+    },
+    {
+      "id": "callouts/speech_rounded_outline.svg",
+      "title": "Speech Rounded Outline",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_rounded_outline.svg"
+    },
+    {
+      "id": "callouts/speech_rounded_rose.svg",
+      "title": "Speech Rounded Rose",
+      "category": "callouts",
+      "path": "shapes/callouts/speech_rounded_rose.svg"
+    },
+    {
+      "id": "callouts/thought_bubble.svg",
+      "title": "Thought Bubble",
+      "category": "callouts",
+      "path": "shapes/callouts/thought_bubble.svg"
+    },
+    {
+      "id": "callouts/thought_cloud_amber.svg",
+      "title": "Thought Cloud Amber",
+      "category": "callouts",
+      "path": "shapes/callouts/thought_cloud_amber.svg"
+    },
+    {
+      "id": "callouts/thought_cloud_blue.svg",
+      "title": "Thought Cloud Blue",
+      "category": "callouts",
+      "path": "shapes/callouts/thought_cloud_blue.svg"
+    },
+    {
+      "id": "callouts/thought_cloud_dashed.svg",
+      "title": "Thought Cloud Dashed",
+      "category": "callouts",
+      "path": "shapes/callouts/thought_cloud_dashed.svg"
+    },
+    {
+      "id": "callouts/thought_cloud_emerald.svg",
+      "title": "Thought Cloud Emerald",
+      "category": "callouts",
+      "path": "shapes/callouts/thought_cloud_emerald.svg"
+    },
+    {
+      "id": "callouts/thought_cloud_outline.svg",
+      "title": "Thought Cloud Outline",
+      "category": "callouts",
+      "path": "shapes/callouts/thought_cloud_outline.svg"
+    },
+    {
+      "id": "callouts/thought_cloud_rose.svg",
+      "title": "Thought Cloud Rose",
+      "category": "callouts",
+      "path": "shapes/callouts/thought_cloud_rose.svg"
+    },
+    {
+      "id": "flowchart/data_io.svg",
+      "title": "Data Io",
+      "category": "flowchart",
+      "path": "shapes/flowchart/data_io.svg"
+    },
+    {
+      "id": "flowchart/data_io_amber.svg",
+      "title": "Data Io Amber",
+      "category": "flowchart",
+      "path": "shapes/flowchart/data_io_amber.svg"
+    },
+    {
+      "id": "flowchart/data_io_blue.svg",
+      "title": "Data Io Blue",
+      "category": "flowchart",
+      "path": "shapes/flowchart/data_io_blue.svg"
+    },
+    {
+      "id": "flowchart/data_io_dashed.svg",
+      "title": "Data Io Dashed",
+      "category": "flowchart",
+      "path": "shapes/flowchart/data_io_dashed.svg"
+    },
+    {
+      "id": "flowchart/data_io_emerald.svg",
+      "title": "Data Io Emerald",
+      "category": "flowchart",
+      "path": "shapes/flowchart/data_io_emerald.svg"
+    },
+    {
+      "id": "flowchart/data_io_outline.svg",
+      "title": "Data Io Outline",
+      "category": "flowchart",
+      "path": "shapes/flowchart/data_io_outline.svg"
+    },
+    {
+      "id": "flowchart/data_io_rose.svg",
+      "title": "Data Io Rose",
+      "category": "flowchart",
+      "path": "shapes/flowchart/data_io_rose.svg"
+    },
+    {
+      "id": "flowchart/database.svg",
+      "title": "Database",
+      "category": "flowchart",
+      "path": "shapes/flowchart/database.svg"
+    },
+    {
+      "id": "flowchart/database_amber.svg",
+      "title": "Database Amber",
+      "category": "flowchart",
+      "path": "shapes/flowchart/database_amber.svg"
+    },
+    {
+      "id": "flowchart/database_blue.svg",
+      "title": "Database Blue",
+      "category": "flowchart",
+      "path": "shapes/flowchart/database_blue.svg"
+    },
+    {
+      "id": "flowchart/database_dashed.svg",
+      "title": "Database Dashed",
+      "category": "flowchart",
+      "path": "shapes/flowchart/database_dashed.svg"
+    },
+    {
+      "id": "flowchart/database_emerald.svg",
+      "title": "Database Emerald",
+      "category": "flowchart",
+      "path": "shapes/flowchart/database_emerald.svg"
+    },
+    {
+      "id": "flowchart/database_outline.svg",
+      "title": "Database Outline",
+      "category": "flowchart",
+      "path": "shapes/flowchart/database_outline.svg"
+    },
+    {
+      "id": "flowchart/database_rose.svg",
+      "title": "Database Rose",
+      "category": "flowchart",
+      "path": "shapes/flowchart/database_rose.svg"
+    },
+    {
+      "id": "flowchart/decision.svg",
+      "title": "Decision",
+      "category": "flowchart",
+      "path": "shapes/flowchart/decision.svg"
+    },
+    {
+      "id": "flowchart/decision_amber.svg",
+      "title": "Decision Amber",
+      "category": "flowchart",
+      "path": "shapes/flowchart/decision_amber.svg"
+    },
+    {
+      "id": "flowchart/decision_blue.svg",
+      "title": "Decision Blue",
+      "category": "flowchart",
+      "path": "shapes/flowchart/decision_blue.svg"
+    },
+    {
+      "id": "flowchart/decision_dashed.svg",
+      "title": "Decision Dashed",
+      "category": "flowchart",
+      "path": "shapes/flowchart/decision_dashed.svg"
+    },
+    {
+      "id": "flowchart/decision_emerald.svg",
+      "title": "Decision Emerald",
+      "category": "flowchart",
+      "path": "shapes/flowchart/decision_emerald.svg"
+    },
+    {
+      "id": "flowchart/decision_outline.svg",
+      "title": "Decision Outline",
+      "category": "flowchart",
+      "path": "shapes/flowchart/decision_outline.svg"
+    },
+    {
+      "id": "flowchart/decision_rose.svg",
+      "title": "Decision Rose",
+      "category": "flowchart",
+      "path": "shapes/flowchart/decision_rose.svg"
+    },
+    {
+      "id": "flowchart/document.svg",
+      "title": "Document",
+      "category": "flowchart",
+      "path": "shapes/flowchart/document.svg"
+    },
+    {
+      "id": "flowchart/document_amber.svg",
+      "title": "Document Amber",
+      "category": "flowchart",
+      "path": "shapes/flowchart/document_amber.svg"
+    },
+    {
+      "id": "flowchart/document_blue.svg",
+      "title": "Document Blue",
+      "category": "flowchart",
+      "path": "shapes/flowchart/document_blue.svg"
+    },
+    {
+      "id": "flowchart/document_dashed.svg",
+      "title": "Document Dashed",
+      "category": "flowchart",
+      "path": "shapes/flowchart/document_dashed.svg"
+    },
+    {
+      "id": "flowchart/document_emerald.svg",
+      "title": "Document Emerald",
+      "category": "flowchart",
+      "path": "shapes/flowchart/document_emerald.svg"
+    },
+    {
+      "id": "flowchart/document_outline.svg",
+      "title": "Document Outline",
+      "category": "flowchart",
+      "path": "shapes/flowchart/document_outline.svg"
+    },
+    {
+      "id": "flowchart/document_rose.svg",
+      "title": "Document Rose",
+      "category": "flowchart",
+      "path": "shapes/flowchart/document_rose.svg"
+    },
+    {
+      "id": "flowchart/manual_input_amber.svg",
+      "title": "Manual Input Amber",
+      "category": "flowchart",
+      "path": "shapes/flowchart/manual_input_amber.svg"
+    },
+    {
+      "id": "flowchart/manual_input_blue.svg",
+      "title": "Manual Input Blue",
+      "category": "flowchart",
+      "path": "shapes/flowchart/manual_input_blue.svg"
+    },
+    {
+      "id": "flowchart/manual_input_dashed.svg",
+      "title": "Manual Input Dashed",
+      "category": "flowchart",
+      "path": "shapes/flowchart/manual_input_dashed.svg"
+    },
+    {
+      "id": "flowchart/manual_input_emerald.svg",
+      "title": "Manual Input Emerald",
+      "category": "flowchart",
+      "path": "shapes/flowchart/manual_input_emerald.svg"
+    },
+    {
+      "id": "flowchart/manual_input_outline.svg",
+      "title": "Manual Input Outline",
+      "category": "flowchart",
+      "path": "shapes/flowchart/manual_input_outline.svg"
+    },
+    {
+      "id": "flowchart/manual_input_rose.svg",
+      "title": "Manual Input Rose",
+      "category": "flowchart",
+      "path": "shapes/flowchart/manual_input_rose.svg"
+    },
+    {
+      "id": "flowchart/process.svg",
+      "title": "Process",
+      "category": "flowchart",
+      "path": "shapes/flowchart/process.svg"
+    },
+    {
+      "id": "flowchart/process_amber.svg",
+      "title": "Process Amber",
+      "category": "flowchart",
+      "path": "shapes/flowchart/process_amber.svg"
+    },
+    {
+      "id": "flowchart/process_blue.svg",
+      "title": "Process Blue",
+      "category": "flowchart",
+      "path": "shapes/flowchart/process_blue.svg"
+    },
+    {
+      "id": "flowchart/process_dashed.svg",
+      "title": "Process Dashed",
+      "category": "flowchart",
+      "path": "shapes/flowchart/process_dashed.svg"
+    },
+    {
+      "id": "flowchart/process_emerald.svg",
+      "title": "Process Emerald",
+      "category": "flowchart",
+      "path": "shapes/flowchart/process_emerald.svg"
+    },
+    {
+      "id": "flowchart/process_outline.svg",
+      "title": "Process Outline",
+      "category": "flowchart",
+      "path": "shapes/flowchart/process_outline.svg"
+    },
+    {
+      "id": "flowchart/process_rose.svg",
+      "title": "Process Rose",
+      "category": "flowchart",
+      "path": "shapes/flowchart/process_rose.svg"
+    },
+    {
+      "id": "flowchart/terminator.svg",
+      "title": "Terminator",
+      "category": "flowchart",
+      "path": "shapes/flowchart/terminator.svg"
+    },
+    {
+      "id": "flowchart/terminator_amber.svg",
+      "title": "Terminator Amber",
+      "category": "flowchart",
+      "path": "shapes/flowchart/terminator_amber.svg"
+    },
+    {
+      "id": "flowchart/terminator_blue.svg",
+      "title": "Terminator Blue",
+      "category": "flowchart",
+      "path": "shapes/flowchart/terminator_blue.svg"
+    },
+    {
+      "id": "flowchart/terminator_dashed.svg",
+      "title": "Terminator Dashed",
+      "category": "flowchart",
+      "path": "shapes/flowchart/terminator_dashed.svg"
+    },
+    {
+      "id": "flowchart/terminator_emerald.svg",
+      "title": "Terminator Emerald",
+      "category": "flowchart",
+      "path": "shapes/flowchart/terminator_emerald.svg"
+    },
+    {
+      "id": "flowchart/terminator_outline.svg",
+      "title": "Terminator Outline",
+      "category": "flowchart",
+      "path": "shapes/flowchart/terminator_outline.svg"
+    },
+    {
+      "id": "flowchart/terminator_rose.svg",
+      "title": "Terminator Rose",
+      "category": "flowchart",
+      "path": "shapes/flowchart/terminator_rose.svg"
+    },
+    {
+      "id": "stars/12_point_star.svg",
+      "title": "12 Point Star",
+      "category": "stars",
+      "path": "shapes/stars/12_point_star.svg"
+    },
+    {
+      "id": "stars/4_point_star.svg",
+      "title": "4 Point Star",
+      "category": "stars",
+      "path": "shapes/stars/4_point_star.svg"
+    },
+    {
+      "id": "stars/5_point_star.svg",
+      "title": "5 Point Star",
+      "category": "stars",
+      "path": "shapes/stars/5_point_star.svg"
+    },
+    {
+      "id": "stars/6_point_star.svg",
+      "title": "6 Point Star",
+      "category": "stars",
+      "path": "shapes/stars/6_point_star.svg"
+    },
+    {
+      "id": "stars/8_point_star.svg",
+      "title": "8 Point Star",
+      "category": "stars",
+      "path": "shapes/stars/8_point_star.svg"
+    },
+    {
+      "id": "stars/explosion_burst.svg",
+      "title": "Explosion Burst",
+      "category": "stars",
+      "path": "shapes/stars/explosion_burst.svg"
+    },
+    {
+      "id": "stars/star_10_point_amber.svg",
+      "title": "Star 10 Point Amber",
+      "category": "stars",
+      "path": "shapes/stars/star_10_point_amber.svg"
+    },
+    {
+      "id": "stars/star_10_point_blue.svg",
+      "title": "Star 10 Point Blue",
+      "category": "stars",
+      "path": "shapes/stars/star_10_point_blue.svg"
+    },
+    {
+      "id": "stars/star_10_point_dashed.svg",
+      "title": "Star 10 Point Dashed",
+      "category": "stars",
+      "path": "shapes/stars/star_10_point_dashed.svg"
+    },
+    {
+      "id": "stars/star_10_point_emerald.svg",
+      "title": "Star 10 Point Emerald",
+      "category": "stars",
+      "path": "shapes/stars/star_10_point_emerald.svg"
+    },
+    {
+      "id": "stars/star_10_point_outline.svg",
+      "title": "Star 10 Point Outline",
+      "category": "stars",
+      "path": "shapes/stars/star_10_point_outline.svg"
+    },
+    {
+      "id": "stars/star_10_point_rose.svg",
+      "title": "Star 10 Point Rose",
+      "category": "stars",
+      "path": "shapes/stars/star_10_point_rose.svg"
+    },
+    {
+      "id": "stars/star_12_point_amber.svg",
+      "title": "Star 12 Point Amber",
+      "category": "stars",
+      "path": "shapes/stars/star_12_point_amber.svg"
+    },
+    {
+      "id": "stars/star_12_point_blue.svg",
+      "title": "Star 12 Point Blue",
+      "category": "stars",
+      "path": "shapes/stars/star_12_point_blue.svg"
+    },
+    {
+      "id": "stars/star_12_point_dashed.svg",
+      "title": "Star 12 Point Dashed",
+      "category": "stars",
+      "path": "shapes/stars/star_12_point_dashed.svg"
+    },
+    {
+      "id": "stars/star_12_point_emerald.svg",
+      "title": "Star 12 Point Emerald",
+      "category": "stars",
+      "path": "shapes/stars/star_12_point_emerald.svg"
+    },
+    {
+      "id": "stars/star_12_point_outline.svg",
+      "title": "Star 12 Point Outline",
+      "category": "stars",
+      "path": "shapes/stars/star_12_point_outline.svg"
+    },
+    {
+      "id": "stars/star_12_point_rose.svg",
+      "title": "Star 12 Point Rose",
+      "category": "stars",
+      "path": "shapes/stars/star_12_point_rose.svg"
+    },
+    {
+      "id": "stars/star_4_point_amber.svg",
+      "title": "Star 4 Point Amber",
+      "category": "stars",
+      "path": "shapes/stars/star_4_point_amber.svg"
+    },
+    {
+      "id": "stars/star_4_point_blue.svg",
+      "title": "Star 4 Point Blue",
+      "category": "stars",
+      "path": "shapes/stars/star_4_point_blue.svg"
+    },
+    {
+      "id": "stars/star_4_point_dashed.svg",
+      "title": "Star 4 Point Dashed",
+      "category": "stars",
+      "path": "shapes/stars/star_4_point_dashed.svg"
+    },
+    {
+      "id": "stars/star_4_point_emerald.svg",
+      "title": "Star 4 Point Emerald",
+      "category": "stars",
+      "path": "shapes/stars/star_4_point_emerald.svg"
+    },
+    {
+      "id": "stars/star_4_point_outline.svg",
+      "title": "Star 4 Point Outline",
+      "category": "stars",
+      "path": "shapes/stars/star_4_point_outline.svg"
+    },
+    {
+      "id": "stars/star_4_point_rose.svg",
+      "title": "Star 4 Point Rose",
+      "category": "stars",
+      "path": "shapes/stars/star_4_point_rose.svg"
+    },
+    {
+      "id": "stars/star_5_point_amber.svg",
+      "title": "Star 5 Point Amber",
+      "category": "stars",
+      "path": "shapes/stars/star_5_point_amber.svg"
+    },
+    {
+      "id": "stars/star_5_point_blue.svg",
+      "title": "Star 5 Point Blue",
+      "category": "stars",
+      "path": "shapes/stars/star_5_point_blue.svg"
+    },
+    {
+      "id": "stars/star_5_point_dashed.svg",
+      "title": "Star 5 Point Dashed",
+      "category": "stars",
+      "path": "shapes/stars/star_5_point_dashed.svg"
+    },
+    {
+      "id": "stars/star_5_point_emerald.svg",
+      "title": "Star 5 Point Emerald",
+      "category": "stars",
+      "path": "shapes/stars/star_5_point_emerald.svg"
+    },
+    {
+      "id": "stars/star_5_point_outline.svg",
+      "title": "Star 5 Point Outline",
+      "category": "stars",
+      "path": "shapes/stars/star_5_point_outline.svg"
+    },
+    {
+      "id": "stars/star_5_point_rose.svg",
+      "title": "Star 5 Point Rose",
+      "category": "stars",
+      "path": "shapes/stars/star_5_point_rose.svg"
+    },
+    {
+      "id": "stars/star_6_point_amber.svg",
+      "title": "Star 6 Point Amber",
+      "category": "stars",
+      "path": "shapes/stars/star_6_point_amber.svg"
+    },
+    {
+      "id": "stars/star_6_point_blue.svg",
+      "title": "Star 6 Point Blue",
+      "category": "stars",
+      "path": "shapes/stars/star_6_point_blue.svg"
+    },
+    {
+      "id": "stars/star_6_point_dashed.svg",
+      "title": "Star 6 Point Dashed",
+      "category": "stars",
+      "path": "shapes/stars/star_6_point_dashed.svg"
+    },
+    {
+      "id": "stars/star_6_point_emerald.svg",
+      "title": "Star 6 Point Emerald",
+      "category": "stars",
+      "path": "shapes/stars/star_6_point_emerald.svg"
+    },
+    {
+      "id": "stars/star_6_point_outline.svg",
+      "title": "Star 6 Point Outline",
+      "category": "stars",
+      "path": "shapes/stars/star_6_point_outline.svg"
+    },
+    {
+      "id": "stars/star_6_point_rose.svg",
+      "title": "Star 6 Point Rose",
+      "category": "stars",
+      "path": "shapes/stars/star_6_point_rose.svg"
+    },
+    {
+      "id": "stars/star_7_point_amber.svg",
+      "title": "Star 7 Point Amber",
+      "category": "stars",
+      "path": "shapes/stars/star_7_point_amber.svg"
+    },
+    {
+      "id": "stars/star_7_point_blue.svg",
+      "title": "Star 7 Point Blue",
+      "category": "stars",
+      "path": "shapes/stars/star_7_point_blue.svg"
+    },
+    {
+      "id": "stars/star_7_point_dashed.svg",
+      "title": "Star 7 Point Dashed",
+      "category": "stars",
+      "path": "shapes/stars/star_7_point_dashed.svg"
+    },
+    {
+      "id": "stars/star_7_point_emerald.svg",
+      "title": "Star 7 Point Emerald",
+      "category": "stars",
+      "path": "shapes/stars/star_7_point_emerald.svg"
+    },
+    {
+      "id": "stars/star_7_point_outline.svg",
+      "title": "Star 7 Point Outline",
+      "category": "stars",
+      "path": "shapes/stars/star_7_point_outline.svg"
+    },
+    {
+      "id": "stars/star_7_point_rose.svg",
+      "title": "Star 7 Point Rose",
+      "category": "stars",
+      "path": "shapes/stars/star_7_point_rose.svg"
+    },
+    {
+      "id": "stars/star_8_point_amber.svg",
+      "title": "Star 8 Point Amber",
+      "category": "stars",
+      "path": "shapes/stars/star_8_point_amber.svg"
+    },
+    {
+      "id": "stars/star_8_point_blue.svg",
+      "title": "Star 8 Point Blue",
+      "category": "stars",
+      "path": "shapes/stars/star_8_point_blue.svg"
+    },
+    {
+      "id": "stars/star_8_point_dashed.svg",
+      "title": "Star 8 Point Dashed",
+      "category": "stars",
+      "path": "shapes/stars/star_8_point_dashed.svg"
+    },
+    {
+      "id": "stars/star_8_point_emerald.svg",
+      "title": "Star 8 Point Emerald",
+      "category": "stars",
+      "path": "shapes/stars/star_8_point_emerald.svg"
+    },
+    {
+      "id": "stars/star_8_point_outline.svg",
+      "title": "Star 8 Point Outline",
+      "category": "stars",
+      "path": "shapes/stars/star_8_point_outline.svg"
+    },
+    {
+      "id": "stars/star_8_point_rose.svg",
+      "title": "Star 8 Point Rose",
+      "category": "stars",
+      "path": "shapes/stars/star_8_point_rose.svg"
+    },
+    {
+      "id": "symbols/check_badge.svg",
+      "title": "Check Badge",
+      "category": "symbols",
+      "path": "shapes/symbols/check_badge.svg"
+    },
+    {
+      "id": "symbols/heart.svg",
+      "title": "Heart",
+      "category": "symbols",
+      "path": "shapes/symbols/heart.svg"
+    },
+    {
+      "id": "symbols/heart_amber.svg",
+      "title": "Heart Amber",
+      "category": "symbols",
+      "path": "shapes/symbols/heart_amber.svg"
+    },
+    {
+      "id": "symbols/heart_blue.svg",
+      "title": "Heart Blue",
+      "category": "symbols",
+      "path": "shapes/symbols/heart_blue.svg"
+    },
+    {
+      "id": "symbols/heart_dashed.svg",
+      "title": "Heart Dashed",
+      "category": "symbols",
+      "path": "shapes/symbols/heart_dashed.svg"
+    },
+    {
+      "id": "symbols/heart_emerald.svg",
+      "title": "Heart Emerald",
+      "category": "symbols",
+      "path": "shapes/symbols/heart_emerald.svg"
+    },
+    {
+      "id": "symbols/heart_outline.svg",
+      "title": "Heart Outline",
+      "category": "symbols",
+      "path": "shapes/symbols/heart_outline.svg"
+    },
+    {
+      "id": "symbols/heart_rose.svg",
+      "title": "Heart Rose",
+      "category": "symbols",
+      "path": "shapes/symbols/heart_rose.svg"
+    },
+    {
+      "id": "symbols/lightning_amber.svg",
+      "title": "Lightning Amber",
+      "category": "symbols",
+      "path": "shapes/symbols/lightning_amber.svg"
+    },
+    {
+      "id": "symbols/lightning_blue.svg",
+      "title": "Lightning Blue",
+      "category": "symbols",
+      "path": "shapes/symbols/lightning_blue.svg"
+    },
+    {
+      "id": "symbols/lightning_bolt.svg",
+      "title": "Lightning Bolt",
+      "category": "symbols",
+      "path": "shapes/symbols/lightning_bolt.svg"
+    },
+    {
+      "id": "symbols/lightning_dashed.svg",
+      "title": "Lightning Dashed",
+      "category": "symbols",
+      "path": "shapes/symbols/lightning_dashed.svg"
+    },
+    {
+      "id": "symbols/lightning_emerald.svg",
+      "title": "Lightning Emerald",
+      "category": "symbols",
+      "path": "shapes/symbols/lightning_emerald.svg"
+    },
+    {
+      "id": "symbols/lightning_outline.svg",
+      "title": "Lightning Outline",
+      "category": "symbols",
+      "path": "shapes/symbols/lightning_outline.svg"
+    },
+    {
+      "id": "symbols/lightning_rose.svg",
+      "title": "Lightning Rose",
+      "category": "symbols",
+      "path": "shapes/symbols/lightning_rose.svg"
+    },
+    {
+      "id": "symbols/plus_cross.svg",
+      "title": "Plus Cross",
+      "category": "symbols",
+      "path": "shapes/symbols/plus_cross.svg"
+    },
+    {
+      "id": "symbols/plus_cross_amber.svg",
+      "title": "Plus Cross Amber",
+      "category": "symbols",
+      "path": "shapes/symbols/plus_cross_amber.svg"
+    },
+    {
+      "id": "symbols/plus_cross_blue.svg",
+      "title": "Plus Cross Blue",
+      "category": "symbols",
+      "path": "shapes/symbols/plus_cross_blue.svg"
+    },
+    {
+      "id": "symbols/plus_cross_dashed.svg",
+      "title": "Plus Cross Dashed",
+      "category": "symbols",
+      "path": "shapes/symbols/plus_cross_dashed.svg"
+    },
+    {
+      "id": "symbols/plus_cross_emerald.svg",
+      "title": "Plus Cross Emerald",
+      "category": "symbols",
+      "path": "shapes/symbols/plus_cross_emerald.svg"
+    },
+    {
+      "id": "symbols/plus_cross_outline.svg",
+      "title": "Plus Cross Outline",
+      "category": "symbols",
+      "path": "shapes/symbols/plus_cross_outline.svg"
+    },
+    {
+      "id": "symbols/plus_cross_rose.svg",
+      "title": "Plus Cross Rose",
+      "category": "symbols",
+      "path": "shapes/symbols/plus_cross_rose.svg"
+    },
+    {
+      "id": "symbols/ribbon_banner_amber.svg",
+      "title": "Ribbon Banner Amber",
+      "category": "symbols",
+      "path": "shapes/symbols/ribbon_banner_amber.svg"
+    },
+    {
+      "id": "symbols/ribbon_banner_blue.svg",
+      "title": "Ribbon Banner Blue",
+      "category": "symbols",
+      "path": "shapes/symbols/ribbon_banner_blue.svg"
+    },
+    {
+      "id": "symbols/ribbon_banner_dashed.svg",
+      "title": "Ribbon Banner Dashed",
+      "category": "symbols",
+      "path": "shapes/symbols/ribbon_banner_dashed.svg"
+    },
+    {
+      "id": "symbols/ribbon_banner_emerald.svg",
+      "title": "Ribbon Banner Emerald",
+      "category": "symbols",
+      "path": "shapes/symbols/ribbon_banner_emerald.svg"
+    },
+    {
+      "id": "symbols/ribbon_banner_outline.svg",
+      "title": "Ribbon Banner Outline",
+      "category": "symbols",
+      "path": "shapes/symbols/ribbon_banner_outline.svg"
+    },
+    {
+      "id": "symbols/ribbon_banner_rose.svg",
+      "title": "Ribbon Banner Rose",
+      "category": "symbols",
+      "path": "shapes/symbols/ribbon_banner_rose.svg"
+    },
+    {
+      "id": "symbols/ring_donut_amber.svg",
+      "title": "Ring Donut Amber",
+      "category": "symbols",
+      "path": "shapes/symbols/ring_donut_amber.svg"
+    },
+    {
+      "id": "symbols/ring_donut_blue.svg",
+      "title": "Ring Donut Blue",
+      "category": "symbols",
+      "path": "shapes/symbols/ring_donut_blue.svg"
+    },
+    {
+      "id": "symbols/ring_donut_dashed.svg",
+      "title": "Ring Donut Dashed",
+      "category": "symbols",
+      "path": "shapes/symbols/ring_donut_dashed.svg"
+    },
+    {
+      "id": "symbols/ring_donut_emerald.svg",
+      "title": "Ring Donut Emerald",
+      "category": "symbols",
+      "path": "shapes/symbols/ring_donut_emerald.svg"
+    },
+    {
+      "id": "symbols/ring_donut_outline.svg",
+      "title": "Ring Donut Outline",
+      "category": "symbols",
+      "path": "shapes/symbols/ring_donut_outline.svg"
+    },
+    {
+      "id": "symbols/ring_donut_rose.svg",
+      "title": "Ring Donut Rose",
+      "category": "symbols",
+      "path": "shapes/symbols/ring_donut_rose.svg"
+    },
+    {
+      "id": "symbols/shield.svg",
+      "title": "Shield",
+      "category": "symbols",
+      "path": "shapes/symbols/shield.svg"
+    },
+    {
+      "id": "symbols/shield_amber.svg",
+      "title": "Shield Amber",
+      "category": "symbols",
+      "path": "shapes/symbols/shield_amber.svg"
+    },
+    {
+      "id": "symbols/shield_blue.svg",
+      "title": "Shield Blue",
+      "category": "symbols",
+      "path": "shapes/symbols/shield_blue.svg"
+    },
+    {
+      "id": "symbols/shield_dashed.svg",
+      "title": "Shield Dashed",
+      "category": "symbols",
+      "path": "shapes/symbols/shield_dashed.svg"
+    },
+    {
+      "id": "symbols/shield_emerald.svg",
+      "title": "Shield Emerald",
+      "category": "symbols",
+      "path": "shapes/symbols/shield_emerald.svg"
+    },
+    {
+      "id": "symbols/shield_outline.svg",
+      "title": "Shield Outline",
+      "category": "symbols",
+      "path": "shapes/symbols/shield_outline.svg"
+    },
+    {
+      "id": "symbols/shield_rose.svg",
+      "title": "Shield Rose",
+      "category": "symbols",
+      "path": "shapes/symbols/shield_rose.svg"
+    }
+  ]
+}

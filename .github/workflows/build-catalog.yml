@@ -1,4 +1,4 @@
-name: Build Shapes Catalog
+﻿name: Build Shapes Catalog
 on:
   push:
     branches: [ main ]

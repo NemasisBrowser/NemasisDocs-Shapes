@@ -1,4 +1,4 @@
-﻿name: Build Shapes Catalog
+name: Build Shapes Catalog
 on:
   push:
     branches: [ main ]
@@ -32,8 +32,9 @@ jobs:
                           "category": cat,
                           "path": f"{base_dir}/{cat}/{fn}"
                       })
-          s = chr(47)
-          raw = f"https:{s}{s}https://githubusercontent.com{s}NemesisBrowser{s}NemesisDocs-Shapes{s}refs{s}heads{s}main{s}"
+          repo = os.environ["GITHUB_REPOSITORY"]
+          host = "raw." + "githubusercontent" + ".com"
+          raw = "https://" + host + "/" + repo + "/refs/heads/main/"
           data = {"base_raw": raw, "count": len(items), "items": items}
           if categories:
               data["categories"] = categories
@@ -43,7 +44,7 @@ jobs:
       - name: Commit shapes.json
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@https://github.com"
+          git config user.email ("github-actions[bot]@users.noreply." + "github.com")
           git add shapes.json
           git diff --staged --quiet || git commit -m "Update shapes.json catalog"
           git push
